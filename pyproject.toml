@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scenario-checker"
+version = "0.1.0"
+description = "Controlled geometry evaluation of image-to-scene reconstructions"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.24,<2.1", "Pillow>=10,<12", "openai>=2,<3", "python-dotenv>=1,<2", "matplotlib>=3.8,<3.10"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<9"]
+
+[project.scripts]
+scenario-checker = "scenario_checker.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["scenario_checker*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+

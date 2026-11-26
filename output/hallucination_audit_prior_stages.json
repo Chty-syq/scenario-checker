@@ -1,0 +1,37 @@
+{
+  "stage_a_responses_verified": 72,
+  "stage_a_macro_recomputed": {
+    "single": {
+      "n": 9,
+      "test_iou": 0.7878977755358989,
+      "center_m": 0.3574074074074074
+    },
+    "single_feedback": {
+      "n": 9,
+      "test_iou": 0.7812862786264115,
+      "center_m": 0.3851851851851852
+    },
+    "multi": {
+      "n": 9,
+      "test_iou": 1.0,
+      "center_m": 0.0
+    },
+    "multi_feedback": {
+      "n": 9,
+      "test_iou": 1.0,
+      "center_m": 0.0
+    }
+  },
+  "stage_a_feedback_steps": 36,
+  "stage_a_geometry_changes": 0,
+  "stage_a_appearance_changes": 2,
+  "stage_b_selected_responses_verified": 28,
+  "stage_b_eligible": 6,
+  "stage_b_connection_attempts": 39,
+  "depth_case_input_rgb_mae_recomputed": 0.0,
+  "recorded_sdk_versions": [
+    "2.48.0"
+  ],
+  "first_recorded_start": "2026-11-10T07:28:14.091656+00:00",
+  "last_recorded_start": "2026-11-10T10:53:05.833324+00:00"
+}
